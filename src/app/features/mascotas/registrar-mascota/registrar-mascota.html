@@ -1,0 +1,23 @@
+<h2>Registrar Mascota</h2>
+
+<form [formGroup]="formMascota">
+
+  <label>Nombre</label>
+  <input type="text" formControlName="nombre">
+
+  <label>Especie</label>
+  <input type="text" formControlName="especie">
+
+  <label>Raza</label>
+  <input type="text" formControlName="raza">
+
+  <label>Edad</label>
+  <input type="number" formControlName="edad">
+
+  <label>Propietario</label>
+  <input type="text" formControlName="propietario">
+
+  <button type="submit">Registrar</button>
+
+</form>
+<form [formGroup]="formMascota" (ngSubmit)="registrarMascota()"></form>
